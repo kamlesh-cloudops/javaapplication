@@ -26,5 +26,10 @@ resource "aws_vpc" "Kamleshvpc3"{
 }
 resource "aws_vpc" "Kamleshvpc4"{
     cidr_block="10.13.0.0/16"
-    tags={Name=Kamlesh-4"}
+    tags={Name="Kamlesh-4"}
+}
+
+resource "aws_vpc" "newec2"{
+    cidr_block="10.13.0.0/16"
+    tags={Name="newec2"}
 }
